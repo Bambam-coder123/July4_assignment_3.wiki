@@ -1,0 +1,4 @@
+Your Private Space for Healing, Reflection, and Growth
+
+Welcome to Mental Health Journal, an open-source, privacy-first journaling platform built to support your emotional well-being. Whether you're tracking moods, logging daily thoughts, or exploring mindfulness prompts, this app is a safe, non-judgmental space to help you reflect, heal, and grow.
+
