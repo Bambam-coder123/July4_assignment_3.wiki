@@ -1,1 +1,1 @@
-### &copy: 2025 Safe Space Mental Health Journal. All rights reserved.
+### © 2025 Safe Space Mental Health Journal. All rights reserved.
